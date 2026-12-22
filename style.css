@@ -936,15 +936,16 @@ h3 {
 }
 .teaching-group > p.meta { margin: 0 0 24px; }
 .teaching-year {
-  border: 1px solid var(--line);
-  background: var(--surface);
-  margin-top: 14px;
+  border-bottom: 1px solid var(--line);
+  background: transparent;
+  margin: 0;
 }
+.teaching-year:first-of-type { border-top: 1px solid var(--line); }
 .teaching-year > summary {
   display: flex;
   align-items: center;
   gap: 14px;
-  padding: 18px 24px;
+  padding: 18px 0;
   cursor: pointer;
   list-style: none;
   font-family: var(--serif);
@@ -963,12 +964,11 @@ h3 {
 .teaching-year > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
 .teaching-year-count { color: var(--muted); font-family: var(--sans); font-size: .86rem; font-weight: 400; }
 .teaching-year[open] > summary { border-bottom: 1px solid var(--line); }
-.teaching-year-courses { padding: 0 24px; }
-.teaching-group .course h3 { margin: 0; font-size: 1.5rem; font-weight: 600; }
-.teaching-group .course { padding: 24px 0; }
+.teaching-year-courses { padding: 0; }
+.teaching-group .course h3 { margin: 0; font-size: 1.65rem; font-weight: 600; }
+.teaching-group .course { padding: 34px 0; }
 @media (max-width: 760px) {
   .teaching-group > h2 { font-size: 1.65rem; }
-  .teaching-year > summary { padding: 15px 16px; }
-  .teaching-year-courses { padding: 0 16px; }
-  .teaching-group .course { padding: 22px 0; }
+  .teaching-year > summary { padding: 15px 0; }
+  .teaching-group .course { padding: 28px 0; }
 }
